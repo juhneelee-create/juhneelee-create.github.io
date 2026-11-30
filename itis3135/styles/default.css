@@ -103,7 +103,8 @@ main {
   line-height: 1.2;
 }
 
-h6 {
+h6,
+.display-name {
   font-size: clamp(0.8rem, 3vw, 2rem);
   white-space: nowrap;
 }

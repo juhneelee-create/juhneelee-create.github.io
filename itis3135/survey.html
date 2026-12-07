@@ -3,18 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Survey - Chi Innovations</title>
+  <title>Chingtzu Lee's Courageous Leopards | ITIS3135 | Survey Form</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="stylesheet" href="styles/default.css">
+  <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
   <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
   <div data-include="components/header.html"></div>
   <main>
     <h2>Survey Form</h2>
-    <p>Survey questions and response controls will be added here.</p>
+    <p>Share feedback about this course site to help guide future projects. Responses stay in this browser and are not sent or stored.</p>
+    <!-- The course-illustration class applies consistent responsive sizing and spacing to this image. -->
+    <img class="course-illustration" src="images/curious-llama.svg" alt="Curious llama mascot inviting visitors to share feedback">
+    <!-- The field-wrap class provides the shared vertical layout for each labeled control. -->
+    <form data-survey-form>
+      <fieldset>
+        <legend>About Your Visit</legend>
+        <label class="field-wrap">
+          Which course project did you explore?
+          <select name="project" required>
+            <option value="" selected disabled>Choose a project</option>
+            <option value="introduction">Introduction</option>
+            <option value="inventory">Inventory</option>
+            <option value="playing-cards">Playing Cards</option>
+            <option value="other">Another project</option>
+          </select>
+        </label>
+        <label class="field-wrap">
+          How would you rate the site from 1 to 5?
+          <input name="rating" type="number" min="1" max="5" required>
+        </label>
+        <label class="field-wrap">
+          What topic or feature would you like to see next?
+          <input name="nextFeature" type="text" maxlength="100">
+        </label>
+        <label>
+          <input name="recommend" type="checkbox" value="yes">
+          I would recommend this course site.
+        </label>
+        <label class="field-wrap">
+          Additional comments
+          <textarea name="comments" rows="4" maxlength="500"></textarea>
+        </label>
+      </fieldset>
+      <!-- This div groups the form buttons; form-actions provides their shared layout. -->
+      <div class="form-actions">
+        <button type="submit">Submit Survey</button>
+        <button class="secondary-button" type="reset">Clear Responses</button>
+      </div>
+    </form>
+    <p data-survey-status role="status" aria-live="polite" hidden></p>
   </main>
   <div data-include="components/footer.html"></div>
   <script src="scripts/include.min.js"></script>
-  <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+  <script src="scripts/survey.js"></script>
 </body>
 </html>

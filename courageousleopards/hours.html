@@ -14,7 +14,7 @@
   <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
-  <!-- Shared components provide the page chrome; the page-title class reuses responsive heading styles. -->
+  <!-- The shared header is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/header.html"></div>
   <main>
     <h2 class="page-title">Hours: Courageous Leopard's Cartography</h2>
@@ -38,12 +38,14 @@
         </tbody>
       </table>
       <p>These are sample hours for a classroom concept, not live business hours. If this idea ever became real, seasonal changes and pop-up dates would be posted here first.</p>
-      <div class="live-status" aria-live="polite">
-        <p><strong>Kiosk status:</strong> <span id="kiosk-status">Checking the clock…</span></p>
+      <!-- An aside groups the live kiosk status and message as supplemental, changing information. -->
+      <aside class="live-status" aria-live="polite">
+        <p><strong>Kiosk status:</strong> <output id="kiosk-status">Checking the clock…</output></p>
         <p id="kiosk-message"></p>
-      </div>
+      </aside>
     </section>
   </main>
+  <!-- The shared footer is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/footer.html"></div>
   <script src="scripts/include.min.js"></script>
   <script src="scripts/mascot.js"></script>

@@ -227,12 +227,9 @@ footer p {
   border-left: 0.35rem solid #d27545;
 }
 
-.route-card h3 {
-  margin-top: 0;
-}
-
-.route-card.is-hidden {
-  display: none;
+.route-title {
+  flex-basis: 100%;
+  margin: 0;
 }
 
 .route-planner {
@@ -243,7 +240,6 @@ footer p {
   border: 1px solid #c8b58e;
 }
 
-.route-planner h3,
 .route-planner p {
   flex-basis: 100%;
   margin: 0;

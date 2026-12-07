@@ -14,7 +14,7 @@
   <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
-  <!-- Shared components provide the page chrome; the page-title class reuses responsive heading styles. -->
+  <!-- The shared header is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/header.html"></div>
   <main>
     <h2 class="page-title">How It Works: Courageous Leopard's Cartography</h2>
@@ -32,7 +32,7 @@
       </ol>
       <p>Go with a companion if you like, check weather and accessibility before setting out, and turn back whenever you need. The best ending is getting home with a new story about a place you already knew.</p>
       <form id="route-planner" class="route-planner">
-        <h3>Plan a Pocket Expedition</h3>
+        <h3 class="route-title">Plan a Pocket Expedition</h3>
         <p>Choose your time and pace, then let the route cabinet make a suggestion.</p>
         <label for="available-time">Available time</label>
         <select id="available-time" name="available-time">
@@ -50,6 +50,7 @@
       <p id="route-result" class="route-result" aria-live="polite"></p>
     </section>
   </main>
+  <!-- The shared footer is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/footer.html"></div>
   <script src="scripts/include.min.js"></script>
   <script src="scripts/mascot.js"></script>

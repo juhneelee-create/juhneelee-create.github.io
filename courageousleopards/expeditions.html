@@ -14,7 +14,7 @@
   <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
-  <!-- Shared components provide the page chrome; the page-title class reuses responsive heading styles. -->
+  <!-- The shared header is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/header.html"></div>
   <main>
     <h2 class="page-title">Expeditions: Courageous Leopard's Cartography</h2>
@@ -26,28 +26,30 @@
       <h3>Three Ways to Take the Scenic Route</h3>
       <p>A Pocket Expedition is a printed mini-guide for a roughly twenty-minute wander. It has a simple route, a few story prompts, and observation challenges that work for one person or a small group.</p>
       <p>Our first collection stays intentionally small, with three routes that can be enjoyed separately or traded with a friend:</p>
-      <div class="route-controls" aria-label="Filter expeditions by duration">
+      <!-- A nav element groups these route-filter controls as a focused navigation-style control cluster. -->
+      <nav class="route-controls" aria-label="Filter expeditions by duration">
         <button type="button" data-filter="all" aria-pressed="true">All routes</button>
         <button type="button" data-filter="short" aria-pressed="false">15–20 minutes</button>
         <button type="button" data-filter="long" aria-pressed="false">25–30 minutes</button>
-      </div>
-      <div class="route-list">
+      </nav>
+      <!-- A section groups the related route cards and gives the filterable route collection semantic structure. -->
+      <section class="route-list" aria-label="Pocket expeditions">
         <article class="route-card" data-duration="short">
-          <h3>Corner-Circle</h3>
+          <h3 class="route-title">Corner-Circle</h3>
           <p>Spot repeating shapes and unexpected curves on a quick neighborhood loop.</p>
           <p><strong>Approximate length:</strong> 15–20 minutes</p>
         </article>
         <article class="route-card" data-duration="short">
-          <h3>Window Weather</h3>
+          <h3 class="route-title">Window Weather</h3>
           <p>Notice reflections, colors, and shifting light along a public arcade.</p>
           <p><strong>Approximate length:</strong> 15–20 minutes</p>
         </article>
         <article class="route-card" data-duration="long">
-          <h3>The Quiet Detour</h3>
+          <h3 class="route-title">The Quiet Detour</h3>
           <p>Find a calm public place to pause, listen, and sketch a sound in words.</p>
           <p><strong>Approximate length:</strong> 25–30 minutes</p>
         </article>
-      </div>
+      </section>
       <ul>
         <li><strong>Corner-Circle:</strong> spot repeating shapes and unexpected curves on a neighborhood loop.</li>
         <li><strong>Window Weather:</strong> notice reflections, colors, and shifting light along a public arcade.</li>
@@ -56,6 +58,7 @@
       <p>All routes stay on public, walkable paths and are designed for daylight visits.</p>
     </section>
   </main>
+  <!-- The shared footer is loaded by the include script so it appears consistently across all pages. -->
   <div data-include="components/footer.html"></div>
   <script src="scripts/include.min.js"></script>
   <script src="scripts/mascot.js"></script>

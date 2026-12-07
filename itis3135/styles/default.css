@@ -195,6 +195,31 @@ main p {
   max-width: 68ch;
 }
 
+table {
+  width: 100%;
+  margin: 1.5rem 0;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  color: var(--forest);
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+}
+
+th {
+  background: var(--leaf);
+  color: var(--forest);
+}
+
 main a {
   color: #8c3d25;
 }
@@ -274,8 +299,8 @@ footer p {
   gap: 0.4rem 1rem;
 }
 
-.profile-links a,
-.profile-links a:visited {
+footer a,
+footer a:visited {
   color: #8c3d25;
 }
 
@@ -311,12 +336,14 @@ label {
 
 input,
 textarea,
+select,
 button {
   font: inherit;
 }
 
 input,
-textarea {
+textarea,
+select {
   width: 100%;
   box-sizing: border-box;
   padding: 0.7rem 0.8rem;
@@ -324,6 +351,12 @@ textarea {
   border-radius: 0.5rem;
   background: #f9fbfa;
   color: var(--ink);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  margin-right: 0.4rem;
 }
 
 textarea {

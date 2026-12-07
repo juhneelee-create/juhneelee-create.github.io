@@ -28,7 +28,7 @@ routeFilterButtons.forEach((button) => {
     document.querySelectorAll(".route-card").forEach((card) => {
       const matchesFilter =
         selectedFilter === "all" || card.dataset.duration === selectedFilter;
-      card.classList.toggle("is-hidden", !matchesFilter);
+      card.hidden = !matchesFilter;
     });
   });
 });
